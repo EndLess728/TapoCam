@@ -89,3 +89,10 @@ apps/
 shared/
   tapo_helper.py   JSON-over-stdio bridge to pytapo, used by both desktop apps
 ```
+
+## Support the Project
+
+If you find this app useful, consider supporting its development:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20the%20author-f97316?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/mantu.728)
+[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Monty728)
